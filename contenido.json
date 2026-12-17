@@ -3,8 +3,8 @@
   "institucion": "Jurado Nacional de Elecciones",
   "lugar": "Perú",
   "anio": 2026,
-  "fecha": "2026-12-14",
-  "fecha_visible": "14 de diciembre de 2026",
+  "fecha": "2026-12-17",
+  "fecha_visible": "17 de diciembre de 2026",
   "proceso": "Elecciones regionales y municipales 2026",
   "titulo": "Amenazas y extorsión contra candidatos",
   "bajada": "Victimización y denuncias por extorsión, alertas contra candidaturas y riesgos electorales en el Perú.",
@@ -47,6 +47,13 @@
       "titulo": "Amenazas, extorsión y ataques en las ERM 2026",
       "descripcion": "Mapa nacional de 108 casos y análisis de los pedidos de dinero y las presiones sobre las candidaturas.",
       "periodo": "Mayo a noviembre de 2026"
+    },
+    {
+      "archivo": "entrevistas.html",
+      "fuente": "JNE / Entrevistas",
+      "titulo": "Amenazas y decisiones de campaña en las ERM 2026",
+      "descripcion": "Cómo respondieron los equipos de campaña y las autoridades a las amenazas. Entrevistas en 14 regiones.",
+      "periodo": "Corte al 16 de diciembre de 2026"
     }
   ],
   "serie": {
